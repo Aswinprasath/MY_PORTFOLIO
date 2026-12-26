@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Curiosity Atlas — multi-page portfolio
 
 Open `index.html` in a browser, or host the folder on GitHub Pages / Netlify / Vercel. No build step.
@@ -14,3 +15,7 @@ Open `index.html` in a browser, or host the folder on GitHub Pages / Netlify / V
 | New page                                                                               | duplicate any `.html`, change `data-page`, add it to `PAGES` in `components.js` |
 
 Anything marked `[EDIT: ...]` is a placeholder.
+=======
+# MY_PORTFOLIO
+This is the my portfolio. Here, you will know about me.
+>>>>>>> a9c9b0123a83a130b5c9b979815efa5e7b370125
