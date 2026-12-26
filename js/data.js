@@ -256,7 +256,7 @@ window.SITE = {
       text: "Completed higher secondary education with Computer Science, building an initial foundation in programming and technology.",
     },
     {
-      when: "2025–2028 (PRESENT) ",
+      when: "2025–2028 (ONGOING) ",
       title: "B.Sc. Computer Science",
       text: "Pursuing a degree specializing in Artificial Intelligence and Data Science at Karpagam University, while developing skills in programming and web development.",
     },
