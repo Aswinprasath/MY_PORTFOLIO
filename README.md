@@ -1,21 +1,35 @@
-<<<<<<< HEAD
-# The Curiosity Atlas — multi-page portfolio
+# Aswin Prasath — Portfolio
 
-Open `index.html` in a browser, or host the folder on GitHub Pages / Netlify / Vercel. No build step.
+Personal portfolio website showcasing my background, skills, projects, and journey as a Computer Science student focused on frontend and full-stack development.
 
-| I want to…                                                                             | Edit                                                                            |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| Change name, email, socials, intro, skills, projects, education, certificates, toolkit | `js/data.js` (the only content file)                                            |
-| Add / remove a project                                                                 | copy or delete a `{ ... }` block in `projects`                                  |
-| Add project images, GitHub and live-demo links                                         | `image`, `github`, `demo` fields; images go in `assets/projects/`               |
-| Add a certificate file                                                                 | `file` field; files go in `assets/certs/`                                       |
-| Replace the résumé                                                                     | overwrite `assets/resume.pdf`                                                   |
-| Change colours / fonts                                                                 | `:root` variables at the top of `css/style.css`                                 |
-| New section type                                                                       | add a function in `js/components.js`, use `<section data-c="name">` on any page |
-| New page                                                                               | duplicate any `.html`, change `data-page`, add it to `PAGES` in `components.js` |
+## About
 
-Anything marked `[EDIT: ...]` is a placeholder.
-=======
-# MY_PORTFOLIO
-This is the my portfolio. Here, you will know about me.
->>>>>>> a9c9b0123a83a130b5c9b979815efa5e7b370125
+I'm Aswin Prasath, a Computer Science student interested in building practical web applications and exploring modern web technologies.
+
+## Built With
+
+- HTML
+- CSS
+- JavaScript
+
+## Features
+
+- Responsive design
+- Personal introduction and skills
+- Selected projects
+- Contact section
+- Social media links
+
+## Live Website
+
+[View Portfolio](YOUR_PORTFOLIO_URL)
+
+## Contact
+
+- **Email:** gowthamginju9524@gmail.com
+- **GitHub:** [Aswinprasath](https://github.com/Aswinprasath)
+- **LinkedIn:** [Aswin Prasath](https://www.linkedin.com/in/link-aswinprasath/)
+
+---
+
+© 2026 Aswin Prasath. All rights reserved.
