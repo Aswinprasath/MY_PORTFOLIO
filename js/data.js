@@ -248,16 +248,17 @@ window.SITE = {
   ],
 
   /* ---------- 6. JOURNEY (timeline on Education page) ---------- */
+
   journey: [
     {
-      when: "2024-2025",
+      when: "2024–2025",
       title: "Higher Secondary Education",
-      text: "Completed higher secondary education with Computer Science, developing an initial foundation in programming and technology.",
+      text: "Completed higher secondary education with Computer Science, building an initial foundation in programming and technology.",
     },
     {
-      when: "2025–2028",
+      when: "2025–2028 (PRESENT) ",
       title: "B.Sc. Computer Science",
-      text: "Pursuing a degree specializing in Artificial Intelligence and Data Science, while developing an interest in software and web development.",
+      text: "Pursuing a degree specializing in Artificial Intelligence and Data Science at Karpagam University, while developing skills in programming and web development.",
     },
     {
       when: "Oct – Nov 2025",
@@ -265,24 +266,19 @@ window.SITE = {
       text: "Completed a 30-day training program covering Figma, wireframing, prototyping, design thinking, and user experience fundamentals.",
     },
     {
-      when: "Dec 2025",
-      title: "Full-Stack Development Training",
-      text: "Completed training in HTML, CSS, JavaScript, React, and Node.js, building a foundation in modern web development.",
-    },
-    {
       when: "Apr – Jul 2026",
-      title: "Full-Stack Web Development Intern at UM Pvt.Ltd",
-      text: "Gained practical experience in frontend and backend web development through hands-on application development tasks.",
+      title: "Full Stack Web Development Intern — Unified Mentor",
+      text: "Contributed to web application development, gaining hands-on experience with frontend and backend technologies, real-world projects, and collaborative development practices.",
     },
     {
-      when: "Dec 2025",
-      title: "Full-Stack Development Training",
-      text: "Completed training in HTML, CSS, JavaScript, React, and Node.js, building a foundation in modern web development.",
+      when: "May – Jun 2026",
+      title: "Full Stack Web Development Intern — Shyoski IT Services",
+      text: "Gained practical experience in frontend and backend web development, applying technical knowledge to development tasks while strengthening coding and problem-solving skills.",
     },
     {
-      when: "Dec 2025",
-      title: "Full-Stack Development Training",
-      text: "Completed training in HTML, CSS, JavaScript, React, and Node.js, building a foundation in modern web development.",
+      when: "May 2026",
+      title: "AI-Assisted Full Stack Development Intern — INFOCS Technologies",
+      text: "Completed a 15-day On-Site intensive internship covering frontend and backend development, database integration, modern web technologies, and AI-enabled web applications.",
     },
   ],
 
